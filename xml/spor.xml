@@ -31,12 +31,6 @@
 		<src>BEAQN_NKx60</src>
 	</media>
 	<media>
-		<title>TJK TV Eyerleme Alanı İstanbul</title>
-		<thumb>https://i.ytimg.com/vi/KfJdf8RdnKM/hqdefault.jpg</thumb>
-		<type>youtube</type>
-		<src>KfJdf8RdnKM</src>
-	</media>
-	<media>
 		<title>Start Kura Çekimi İzmir</title>
 		<thumb>https://i.ytimg.com/vi/X-iVNRXMGTs/hqdefault.jpg</thumb>
 		<type>youtube</type>
@@ -47,11 +41,5 @@
 		<thumb>https://i.ytimg.com/vi/EmKIRxDW-Lw/hqdefault.jpg</thumb>
 		<type>youtube</type>
 		<src>EmKIRxDW-Lw</src>
-	</media>
-	<media>
-		<title>Spor Arası | 9 Aralık 2026</title>
-		<thumb>https://i.ytimg.com/vi/ACCKyMbwJNw/hqdefault.jpg</thumb>
-		<type>youtube</type>
-		<src>ACCKyMbwJNw</src>
 	</media>
 </media>
