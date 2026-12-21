@@ -7,16 +7,16 @@
 		<src>i7UpPgxfZZ8</src>
 	</media>
 	<media>
+		<title>A Spor Canlı Yayın 🔴</title>
+		<thumb>https://i.ytimg.com/vi/fxYtDJahTuM/hqdefault.jpg</thumb>
+		<type>youtube</type>
+		<src>fxYtDJahTuM</src>
+	</media>
+	<media>
 		<title>A Spor Live | Latest Football News, Transfer Rumors, Breaking News</title>
 		<thumb>https://i.ytimg.com/vi/w2UJlPU9DRo/hqdefault.jpg</thumb>
 		<type>youtube</type>
 		<src>w2UJlPU9DRo</src>
-	</media>
-	<media>
-		<title>A Spor Canlı Yayın 🔴 Beşiktaş - Çaykur Rizespor | Son Dakika Gelişmeleri</title>
-		<thumb>https://i.ytimg.com/vi/fxYtDJahTuM/hqdefault.jpg</thumb>
-		<type>youtube</type>
-		<src>fxYtDJahTuM</src>
 	</media>
 	<media>
 		<title>HT Spor 7/24 Canlı Yayın</title>
@@ -31,6 +31,12 @@
 		<src>-JiByNwCGj4</src>
 	</media>
 	<media>
+		<title>TJK TV Eyerleme Alanı Adana</title>
+		<thumb>https://i.ytimg.com/vi/rQX4TawwwnA/hqdefault.jpg</thumb>
+		<type>youtube</type>
+		<src>rQX4TawwwnA</src>
+	</media>
+	<media>
 		<title>Start Kura Çekimi Adana</title>
 		<thumb>https://i.ytimg.com/vi/Ccb44N6hrAE/hqdefault.jpg</thumb>
 		<type>youtube</type>
@@ -41,11 +47,5 @@
 		<thumb>https://i.ytimg.com/vi/mU8SbLqcIeA/hqdefault.jpg</thumb>
 		<type>youtube</type>
 		<src>mU8SbLqcIeA</src>
-	</media>
-	<media>
-		<title>TJK TV Eyerleme Alanı Adana</title>
-		<thumb>https://i.ytimg.com/vi/rQX4TawwwnA/hqdefault.jpg</thumb>
-		<type>youtube</type>
-		<src>rQX4TawwwnA</src>
 	</media>
 </media>
