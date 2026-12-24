@@ -7,22 +7,22 @@
 		<src>i7UpPgxfZZ8</src>
 	</media>
 	<media>
-		<title>A Spor Canlı Yayın 🔴</title>
-		<thumb>https://i.ytimg.com/vi/fxYtDJahTuM/hqdefault.jpg</thumb>
-		<type>youtube</type>
-		<src>fxYtDJahTuM</src>
-	</media>
-	<media>
 		<title>A Spor Live | Latest Football News, Transfer Rumors, Breaking News</title>
 		<thumb>https://i.ytimg.com/vi/w2UJlPU9DRo/hqdefault.jpg</thumb>
 		<type>youtube</type>
 		<src>w2UJlPU9DRo</src>
 	</media>
 	<media>
-		<title>TJK TV Eyerleme Alanı Şanlıurfa</title>
-		<thumb>https://i.ytimg.com/vi/RbvUa1MHJ3k/hqdefault.jpg</thumb>
+		<title>A Spor Canlı Yayın 🔴</title>
+		<thumb>https://i.ytimg.com/vi/fxYtDJahTuM/hqdefault.jpg</thumb>
 		<type>youtube</type>
-		<src>RbvUa1MHJ3k</src>
+		<src>fxYtDJahTuM</src>
+	</media>
+	<media>
+		<title>HT Spor 7/24 Canlı Yayın</title>
+		<thumb>https://i.ytimg.com/vi/gcWaPe_LBMc/hqdefault.jpg</thumb>
+		<type>youtube</type>
+		<src>gcWaPe_LBMc</src>
 	</media>
 	<media>
 		<title>TJK TV Eyerleme Alanı İstanbul</title>
@@ -31,15 +31,21 @@
 		<src>n0T9Wcx3kO0</src>
 	</media>
 	<media>
-		<title>Start Kura Çekimi İzmir</title>
-		<thumb>https://i.ytimg.com/vi/lUEwFEeiels/hqdefault.jpg</thumb>
-		<type>youtube</type>
-		<src>lUEwFEeiels</src>
-	</media>
-	<media>
 		<title>Start Kura Çekimi Bursa</title>
 		<thumb>https://i.ytimg.com/vi/UJrjR4U0AvM/hqdefault.jpg</thumb>
 		<type>youtube</type>
 		<src>UJrjR4U0AvM</src>
+	</media>
+	<media>
+		<title>TJK TV Eyerleme Alanı Şanlıurfa</title>
+		<thumb>https://i.ytimg.com/vi/RbvUa1MHJ3k/hqdefault.jpg</thumb>
+		<type>youtube</type>
+		<src>RbvUa1MHJ3k</src>
+	</media>
+	<media>
+		<title>Start Kura Çekimi İzmir</title>
+		<thumb>https://i.ytimg.com/vi/lUEwFEeiels/hqdefault.jpg</thumb>
+		<type>youtube</type>
+		<src>lUEwFEeiels</src>
 	</media>
 </media>
